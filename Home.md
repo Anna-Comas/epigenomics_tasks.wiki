@@ -6,6 +6,6 @@
 
 ## Contents
 
-- [Task 3.2 — EN-TEx ChIP-seq downstream analyses](./Task-3.2-EN‐TEx-ChIP‐seq-data:-downstream-analyses)
+- [3.2 — EN-TEx ChIP-seq downstream analyses](https://github.com/Anna-Comas/epigenomics_tasks/wiki/3.2-—-EN%E2%80%90TEx-ChIP%E2%80%90seq-downstream-analyses)
 - [Task 4 — EN-TEx ATAC-seq downstream analyses](./Task-4-EN‐TEx-ATAC‐seq-data:-downstream-analyses)
 - [Task 5 — Distal regulatory activity](./Task-5-Distal-regulatory-activity)
