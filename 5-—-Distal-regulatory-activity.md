@@ -83,7 +83,7 @@ print("\t".join([selectedGene, str(selectedGeneStart), str(x)]))
 
 ```bash
 python /home/me/epigenomics_uvic/bin/get.distance.py --input gene.starts.tsv --start 980000
-# Output: ENSG00000187642.9    982093    2093  ✅
+# Output: ENSG00000187642.9    982093    2093  
 ```
 
 ### 5.6 Distance to closest gene
