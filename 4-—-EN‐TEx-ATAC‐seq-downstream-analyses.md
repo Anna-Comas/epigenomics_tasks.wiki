@@ -1,4 +1,4 @@
-## Task 4 — EN-TEx ATAC-seq downstream analyses
+## 4 — EN-TEx ATAC-seq downstream analyses
 
 ### 4.1 Folder setup
 
